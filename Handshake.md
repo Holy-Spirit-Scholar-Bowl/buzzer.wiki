@@ -1,4 +1,4 @@
-The handshake is the sequence of messages sent when a client joins the server.
+The handshake is the sequence of messages sent when a client joins the [server](server).
 
 After a client connects, the server sends the `name` command. The client responds with a `name` command. The client information (the name, real name, team, and whether the user is host) are contained in the `user` field in the command. 
 
