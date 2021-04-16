@@ -17,3 +17,4 @@ The server and client send commands in [JSON](https://www.json.org). The JSON fo
 ```
 The value of `user` is only read by the server when receiving messages from a client.
 ## List of commands
+* [`online`](online-(command)), sent by the server to notify the client of the [users](user) currently online
