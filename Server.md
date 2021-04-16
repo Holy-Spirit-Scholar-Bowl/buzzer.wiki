@@ -1,0 +1,1 @@
+The server keeps track of receiving information from clients, storing it, and notifying other clients via [commands](Commands).
