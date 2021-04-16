@@ -1,4 +1,4 @@
-The server and client use commands to communicate. Commands have a type (such as "buzz" or "clear"), parameters, and information about the sender and when they were sent.
+The [server](server) and client use commands to communicate. Commands have a type (such as "buzz" or "clear"), parameters, and information about the sender and when they were sent.
 
 ## Format
 The server and client send commands in [JSON](https://www.json.org). The JSON follows the same basic structure:
