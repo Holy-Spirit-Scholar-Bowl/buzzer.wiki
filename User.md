@@ -6,7 +6,7 @@ A user may:
 * **Chat** with others using the `chat` command
 
 ## Attributes
-A user has five attributes stored by the server:
+A user has five attributes stored by the [server](server):
 * **Name**, the text displayed on-screen to identify the user
 * **Real name**, a unique identifier used to track points
 * **Team**, which team the user is on
